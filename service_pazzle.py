@@ -69,6 +69,7 @@ for n in chain[1:]:
 
 print("Ланцюг:", " -> ".join(chain))
 print("Відповідь:", result)
+print("Довжина:", len(result))
 
 # папка для результатiв
 RESULT_DIR = "result"
